@@ -1,0 +1,24 @@
+本仓库包含第三方代码，按各自许可使用：
+
+## scripts/vendor/wcdb_key_tool_windows.py
+
+- 来源：https://github.com/TANGandXUE/wcdb-key-tool
+- 作者：TANGandXUE
+- 许可：MIT License
+- 用途：Windows 上定位微信 `com.Tencent.WCDB.Config.Cipher` 配置对象并解出候选密钥。
+  本仓库仅做了极小的适配（去掉未使用的实验性命令、输出路径可配置）。
+
+保留原文件的版权与许可声明。若需二次分发，请一并保留本说明与原仓库许可。
+
+## 思路与方法的公开来源
+
+以下项目提供了方法层面的参考，本仓库未直接复制其代码：
+
+- ylytdeng/wechat-decrypt —— 内存扫描基础
+- kkocdko —— Linux 上 GDB 断点取口令的方法
+- lopleec/wxchat-export —— Linux 上 ELF 静态分析定位密钥函数
+- sjzar/chatlog —— 早期开源实现（2025-10 已按作者声明移除）
+
+## 本项目其余部分
+
+MIT License，Copyright (c) 2026 MuYu，见 LICENSE。

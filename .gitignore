@@ -1,0 +1,30 @@
+# 解密产物与聊天数据：绝不入库
+work/
+exports/
+reports/
+
+# 密钥
+all_keys.json
+keys*.json
+*.key
+wechat-passphrase.json
+
+# 数据库与 SQLite 附属文件
+*.db
+*.db-wal
+*.db-shm
+*.kvdb
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 杂项
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
